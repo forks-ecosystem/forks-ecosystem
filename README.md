@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Systems Architect and distributed environments developer with experience in designing invariant data and behavior management platforms. I specialize in creating custom architectural solutions "from scratch" for environments where standard, off-the-shelf market products fail to provide systemic stability and effective control.
+Patterns and Systems Architect and distributed environments developer with experience in designing invariant data and behavior management platforms. I specialize in creating custom architectural solutions "from scratch" for environments where standard, off-the-shelf market products fail to provide systemic stability and effective control.
 
 *I view programming languages purely as pragmatic execution tools (having applied over 60 languages to solve specific engineering tasks), focusing instead on fundamental architecture, sustainability, and the systemic logic of meta-platforms.*
 
