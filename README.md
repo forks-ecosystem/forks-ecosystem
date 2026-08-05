@@ -1,4 +1,4 @@
-# motto
+# Motto
 
 An architectural concept remains open until practical experience no longer changes its meaning.
 
