@@ -1,4 +1,4 @@
-# ixBase Manifesto
+# Manifesto
 
 ## Core Principle
 Architecture is discovered through practice, not invented in advance.
