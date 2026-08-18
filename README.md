@@ -13,3 +13,6 @@ Stable principles emerge through repeated validation across independent domains.
 ## Goal
 Enable reproducible approaches to building systems where knowledge, behavior, and evolution 
 are first-class architectural objects.
+
+# LegacyCoin Suite
+LegacyCoin Suite is the entry point and management console for the LBTC / ForkEX ecosystem. Suite does not store secrets.
